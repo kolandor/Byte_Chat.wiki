@@ -6,6 +6,6 @@ Done:
 UI Model of chat
 
 Next steps:
-Extend UI model
-Chat Server, with using wrapped Sockets, Threads and other smells:)
-Client connectivity with Server
+1. Extend UI model
+2. Chat Server, with using wrapped Sockets, Threads and other smells:)
+3. Client connectivity with Server
