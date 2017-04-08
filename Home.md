@@ -4,8 +4,9 @@ This is simple WinAPI/C++ Chat.
 
 Done:
 * UI Model of chat
+* Chat Server prototype
 
 Next steps:
 * Extend UI model
-* Chat Server, with using wrapped Sockets, Threads and other smells:)
+* Add to chat Server wrapped Sockets and other smells:)
 * Client connectivity with Server
