@@ -5,8 +5,10 @@ This is simple WinAPI/C++ Chat.
 Done:
 * UI Model of chat
 * Chat Server prototype
+* Extend UI model
+* Add to chat Server wrapps other smells:)
+* Client connectivity with Server
 
 Next steps:
-* Extend UI model
-* Add to chat Server wrapped Sockets and other smells:)
-* Client connectivity with Server
+
+* Refactoring
